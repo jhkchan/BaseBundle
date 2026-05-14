@@ -33,7 +33,7 @@ abstract class BaseBundle extends Bundle
      *
      * @param ContainerBuilder $container Container
      */
-    public function build(ContainerBuilder $container)
+    public function build(ContainerBuilder $container): void
     {
         parent::build($container);
 
@@ -52,9 +52,9 @@ abstract class BaseBundle extends Bundle
      *
      * @throws \LogicException
      */
-    public function getContainerExtension()
+    public function getContainerExtension(): ?ExtensionInterface
     {
-        return;
+        return null;
     }
 
     /**
